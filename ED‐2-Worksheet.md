@@ -1,3 +1,5 @@
+
+
 1)FUNCTIONS
 USER AND DESINER PERSPECTIVE
 1)To remove tangled hair from the comb easily
@@ -43,9 +45,42 @@ MEAN-3
 4)soft sponge
 5)Mesh screen
 
-MEAN-3
+MEAN-4
 1)Magnetic holder
-2)comb like scrapes
+2)comb like scrape
 3)rubber brush 
 4)Air jet
 5)Waste compartment
+  
+
+FUNCTION TREE
+COMB CLEANING MACHINE
+                          │
+          ┌───────────────┼───────────────┐
+          │               │               │
+     Hold the Comb    Remove Dirt      Collect Waste
+          │               │               │
+      Secure Comb     ┌────┼────┐        ┌──────┐
+          │           │    │    │        │      │
+       Fix comb     Remove Remove Clean  Hair   Dust
+       in place     hair   dust  teeth  collection
+                       │
+                  Rotate / Move
+                  Cleaning Brush
+                          │
+                    Make it Safe
+                          │
+                    Prevent Damage
+
+CONCEPT DESIGN
+1)MANUAL BRUSH BOX
+Mechanism: Fixed dense nylon bristles + guide slot + collection tray — no moving parts, purely manual insertion.
+
+2)ROTATING ROLLER CLEANER
+Mechanism clearly visible: Gear train + 2 brush rollers + hand crank + removable bin. When you turn crank clockwise, rollers rotate inward and pull comb down for cleaning. This is best for faculty.
+
+3)POARTABLE SLIDING CLEANER
+Mechanism: Spring-loaded clamping jaws + replaceable micro-bristle pads + built-in scraper. Slides from base to tip.
+
+4)COMB LIKE SCRAPE
+ Mechanism:It's a linear sliding mechanism where a second scraper comb with thinner teeth slides perpendicular between the teeth of your main dirty comb and pushes the hair/dust out.
